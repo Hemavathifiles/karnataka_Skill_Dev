@@ -12,7 +12,7 @@ public class VariableDemo {
 	static String message="Welcome to Capgemini coding center"; //static var
 	
 
-	public static void main(String[] args) {
+	public static void main(String args[]) {
 		VariableDemo obj=new VariableDemo();
 		System.out.println(obj.price);
 		obj.print();
