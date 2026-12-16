@@ -33,7 +33,7 @@ class Employee5
 		this.employeeId=employeeId;
 		this.employeeName=employeeName;
 	    this.department=department;
-	    this.salary=salary;
+	    this.salary=324500;
 				
 	}
 	
