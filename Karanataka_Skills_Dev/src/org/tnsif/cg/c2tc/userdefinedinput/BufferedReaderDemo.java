@@ -6,7 +6,7 @@ public class BufferedReaderDemo {
 
 	public static void main(String[] args) throws IOException 
 	{
-		BufferedReader br=new BufferedReader(new FileReader ("C:\\Users\\Admin\\OneDrive\\Desktop\\Java Fullstack\\Java Pdf\\demo.txt"));
+		BufferedReader br=new BufferedReader(new FileReader ("C:\\Users\\Admin\\OneDrive\\Desktop\\Java Fullstack\\Java Pdf\\demohema.txt"));
 		String data=" ";
 		while((data=br.readLine())!=null)
 		{
