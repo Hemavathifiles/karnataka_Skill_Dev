@@ -14,12 +14,12 @@ interface UPIPayment
 		System.out.println("UPI Payment Details");
 	}
 }
-class PhonePee implements BankAccount,UPIPayment
+class PhonePe implements BankAccount,UPIPayment
 {
 
 	@Override
 	public void transactionDetails() {
-		System.out.println("PhonePee Transaction Details");
+		System.out.println("PhonePe Transaction Details");
 		
 		BankAccount.super.transactionDetails();
 		UPIPayment.super.transactionDetails();
@@ -30,8 +30,8 @@ class PhonePee implements BankAccount,UPIPayment
 public class MultipleInterfaceDemo2 {
 
 	public static void main(String[] args) {
-		PhonePee pee=new PhonePee();
-		pee.transactionDetails();
+		PhonePe pe=new PhonePe();
+		pe.transactionDetails();
 
 	}
 
